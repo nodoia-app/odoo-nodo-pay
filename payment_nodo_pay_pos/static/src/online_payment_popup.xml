@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <!-- The "Scan to pay" QR fills the screen (Odoo shows it at a quarter of the width), sharp. -->
+    <t t-inherit="pos_online_payment.OnlinePaymentPopup" t-inherit-mode="extension">
+        <xpath expr="//img" position="attributes">
+            <attribute name="class">o_nodo_pay_qr pb-3</attribute>
+            <!-- Odoo draws the QR at 200 px: stretched, its squares come out uneven. Ask for it sharp. -->
+            <attribute name="t-att-src">(props.qrCode || '').replace('width=200&amp;height=200', 'width=800&amp;height=800')</attribute>
+        </xpath>
+        <xpath expr="//div[hasclass('amount')]" position="attributes">
+            <attribute name="class">amount o_nodo_pay_amount</attribute>
+        </xpath>
+    </t>
+</templates>

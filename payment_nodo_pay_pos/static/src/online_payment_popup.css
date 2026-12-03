@@ -1,0 +1,12 @@
+/* The QR a size bigger than Odoo's (a quarter of the width): easy to scan, the order still in view. */
+.o_nodo_pay_qr {
+    display: block;
+    width: min(58vw, 40vh, 280px);
+    max-width: 100%;
+    height: auto;
+}
+
+.o_nodo_pay_amount {
+    font-size: 1.2rem;
+    font-weight: 600;
+}

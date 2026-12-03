@@ -1,0 +1,274 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* payment_nodo_pay
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 19:46+0000\n"
+"PO-Revision-Date: 2026-12-02 19:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "API key"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,field_description:payment_nodo_pay.field_payment_provider__code
+msgid "Code"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,help:payment_nodo_pay.field_payment_provider__nodo_api_key
+msgid ""
+"In the Nodo app: Profile → Settings → API integration → Create key. It "
+"starts with nodo_live_."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "No transaction found for this charge."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,field_description:payment_nodo_pay.field_payment_provider__nodo_api_key
+msgid "Nodo API key"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields.selection,name:payment_nodo_pay.selection__payment_provider__code__nodo_pay
+#: model:payment.provider,name:payment_nodo_pay.payment_provider_nodo_pay
+msgid "Nodo Pay"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:payment.method,name:payment_nodo_pay.payment_method_nodo_pay
+msgid "Nodo Pay (USDT · USDC)"
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay is busy right now. Please try again in a few seconds."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay is connected"
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "Nodo Pay works with USD, EUR or DOP."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay: add your API key first."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.actions.server,name:payment_nodo_pay.cron_nodo_check_pending_ir_actions_server
+msgid "Nodo Pay: check open payments"
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay: could not reach Nodo. Try again in a few minutes."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay: the API key should start with nodo_live_."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"Nodo Pay: the key was not accepted. Check that you copied it whole and that "
+"it was not revoked."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid ""
+"Nodo Pay: the paid amount does not match this order. Check it before "
+"shipping."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid ""
+"Nodo Pay: the payment request expired without payment. The customer can pay "
+"again."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "Nodo Pay: the request could not be completed."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay: the webhook secret starts with whsec_."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"Nodo Pay: this is a test key (nodo_test_). Test keys only work on a test "
+"database prepared by Nodo. Use your nodo_live_ key."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"Nodo Pay: this key is not valid here. Use the nodo_live_ key from the app."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"Nodo Pay: your business is not enabled to collect yet (verification "
+"pending). Write to us from the app."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,help:payment_nodo_pay.field_payment_provider__nodo_webhook_url
+msgid ""
+"Paste this address in the Nodo app (API integration → Webhook) so paid "
+"orders update by themselves."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model,name:payment_nodo_pay.model_payment_provider
+msgid "Payment Provider"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model,name:payment_nodo_pay.model_payment_transaction
+msgid "Payment Transaction"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,field_description:payment_nodo_pay.field_payment_provider__nodo_webhook_url
+msgid "Payment notice (webhook)"
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "Received data with missing charge id."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Test connection"
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "The API did not confirm this charge."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,help:payment_nodo_pay.field_payment_provider__nodo_webhook_secret
+msgid ""
+"The Nodo app shows it (whsec_…) the first time you save the webhook address."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "The key works (%s)."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,help:payment_nodo_pay.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"This amount is below the minimum for paying with USDT or USDC. Please choose"
+" another payment method."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "This charge belongs to another transaction."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,field_description:payment_nodo_pay.field_payment_provider__nodo_webhook_secret
+msgid "Webhook secret"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:payment.provider,auth_msg:payment_nodo_pay.payment_provider_nodo_pay
+msgid "Your payment has been authorized."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:payment.provider,cancel_msg:payment_nodo_pay.payment_provider_nodo_pay
+msgid "Your payment has been cancelled."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:payment.provider,pending_msg:payment_nodo_pay.payment_provider_nodo_pay
+msgid ""
+"Your payment has been successfully processed but is waiting for approval."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:payment.provider,done_msg:payment_nodo_pay.payment_provider_nodo_pay
+msgid "Your payment has been successfully processed."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "live"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "nodo_live_…"
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "test mode"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "whsec_…"
+msgstr ""

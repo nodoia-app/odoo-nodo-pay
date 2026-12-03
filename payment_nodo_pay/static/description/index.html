@@ -1,0 +1,48 @@
+<section class="oe_container" style="font-family:Arial,Helvetica,sans-serif;color:#111;">
+  <div style="max-width:960px;margin:0 auto;padding:32px 16px;">
+    <div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;">
+      <img src="icon.png" alt="" style="width:96px;height:96px;border-radius:22%;"/>
+      <div>
+        <h1 style="font-size:32px;margin:0 0 8px;color:#111;">Accept USDT and USDC</h1>
+        <p style="font-size:18px;margin:0;color:#333;">Your customers pay with crypto. You receive pesos, dollars or euros in your bank.</p>
+      </div>
+    </div>
+
+    <h2 style="font-size:22px;margin:40px 0 12px;color:#111;">How it works</h2>
+    <ol style="font-size:16px;line-height:1.6;color:#333;">
+      <li>At checkout (or when paying an invoice online) the customer chooses <b>Nodo Pay</b>.</li>
+      <li>Odoo creates a payment request with Nodo and sends the customer to a secure payment page with the exact amount and a QR code.</li>
+      <li>The customer pays USDT (Tron) or USDC (Base) from any wallet or exchange.</li>
+      <li>Nodo sends a signed notice to Odoo. The module checks the signature, then asks Nodo again to confirm the payment, amount and currency, and the order is confirmed by itself.</li>
+      <li>If the request expires without payment, the transaction is cancelled and the customer can pay again.</li>
+    </ol>
+
+    <h2 style="font-size:22px;margin:40px 0 12px;color:#111;">At checkout</h2>
+    <img src="checkout.png" alt="Nodo Pay at the Odoo checkout" style="max-width:100%;border:1px solid #ddd;border-radius:12px;"/>
+
+    <h2 style="font-size:22px;margin:40px 0 12px;color:#111;">In the Point of Sale</h2>
+    <p style="font-size:16px;color:#333;">With the <b>POS Online Payment</b> module (included in Odoo 18), the register shows a QR code. The customer scans it with their phone and lands straight on the Nodo Pay page (the small <b>Nodo Pay: Point of Sale QR</b> module installs by itself and skips Odoo's choice page). They pay, their phone goes back to the order by itself, and the register confirms the payment. No extra device.</p>
+    <img src="pos-qr.png" alt="The Odoo register shows the QR code" style="max-width:100%;border:1px solid #ddd;border-radius:12px;margin-bottom:12px;"/>
+    <img src="pos-paid.png" alt="The Odoo register confirms the payment" style="max-width:100%;border:1px solid #ddd;border-radius:12px;"/>
+
+    <h2 style="font-size:22px;margin:40px 0 12px;color:#111;">Settings</h2>
+    <p style="font-size:16px;color:#333;">Tap <b>Connect with Nodo Pay</b>, sign in to your Nodo account and confirm. You come back connected, with nothing to copy. The <b>Test connection</b> button checks it.</p>
+    <img src="settings.png" alt="Nodo Pay settings in Odoo" style="max-width:100%;border:1px solid #ddd;border-radius:12px;"/>
+
+    <h2 style="font-size:22px;margin:40px 0 12px;color:#111;">Setup</h2>
+    <p style="font-size:16px;color:#333;">No Nodo Pay account yet? <a href="https://login.nodoia.app/profile?entry=landing&amp;origen=odoo" style="color:#111;font-weight:bold;">Open your account</a>, verify your business once and save the bank account where you want to receive your money. The module settings show the same button.</p>
+    <ol style="font-size:16px;line-height:1.6;color:#333;">
+      <li>Install the module and open <b>Invoicing / Website → Configuration → Payment Providers → Nodo Pay</b>.</li>
+      <li>Tap <b>Connect with Nodo Pay</b>, sign in to your Nodo account and confirm with Face ID. Odoo receives the key and the payment notice is set up for you.</li>
+      <li>Prefer to do it by hand? In the Nodo app: <b>Profile → Settings → API integration</b>, create a key and paste the <code>nodo_live_</code> key and the <code>whsec_</code> secret in Odoo.</li>
+      <li>Set the state to <b>Enabled</b> and publish the provider.</li>
+      <li>For the register: in <b>Point of Sale → Configuration → Payment Methods</b>, create "Nodo Pay", tick <b>Online Payment</b>, choose Nodo Pay as allowed provider and add it to your register.</li>
+    </ol>
+    <p style="font-size:16px;color:#333;">Currencies: USD, EUR and DOP. You need a verified Nodo business account. Nodo is registered with FinCEN.</p>
+
+    <h2 style="font-size:22px;margin:40px 0 12px;color:#111;">External services</h2>
+    <p style="font-size:16px;color:#333;">This module connects to the Nodo API (api.nodoia.app) to create and confirm payment requests, sending the order total, currency, reference and company name (no customer personal data). Customers pay on the Nodo payment page (pay.nodoia.app).
+    <a href="https://docs.nodoia.app/legal/terminos-de-uso" style="color:#111;">Terms of Use</a> ·
+    <a href="https://docs.nodoia.app/legal/politicas-de-privacidad" style="color:#111;">Privacy Policy</a></p>
+  </div>
+</section>

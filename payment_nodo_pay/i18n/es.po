@@ -1,0 +1,352 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* payment_nodo_pay
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 19:46+0000\n"
+"PO-Revision-Date: 2026-12-02 19:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "API key"
+msgstr "Llave de API"
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,field_description:payment_nodo_pay.field_payment_provider__code
+msgid "Code"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,help:payment_nodo_pay.field_payment_provider__nodo_api_key
+msgid ""
+"In the Nodo app: Profile → Settings → API integration → Create key. It "
+"starts with nodo_live_."
+msgstr "En la app de Nodo: Perfil → Ajustes → Integración API → Crear llave. Empieza con nodo_live_."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "No transaction found for this charge."
+msgstr "No hay ninguna transacción para este pago."
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,field_description:payment_nodo_pay.field_payment_provider__nodo_api_key
+msgid "Nodo API key"
+msgstr "Llave de API de Nodo"
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields.selection,name:payment_nodo_pay.selection__payment_provider__code__nodo_pay
+#: model:payment.provider,name:payment_nodo_pay.payment_provider_nodo_pay
+msgid "Nodo Pay"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:payment.method,name:payment_nodo_pay.payment_method_nodo_pay
+msgid "Nodo Pay (USDT · USDC)"
+msgstr "Nodo Pay (USDT · USDC)"
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay is busy right now. Please try again in a few seconds."
+msgstr "Nodo Pay está ocupado en este momento. Inténtalo de nuevo en unos segundos."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay is connected"
+msgstr "Nodo Pay está conectado"
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "Nodo Pay works with USD, EUR or DOP."
+msgstr "Nodo Pay funciona con USD, EUR o DOP."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay: add your API key first."
+msgstr "Nodo Pay: primero agrega tu llave de API."
+
+#. module: payment_nodo_pay
+#: model:ir.actions.server,name:payment_nodo_pay.cron_nodo_check_pending_ir_actions_server
+msgid "Nodo Pay: check open payments"
+msgstr "Nodo Pay: revisar pagos abiertos"
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay: could not reach Nodo. Try again in a few minutes."
+msgstr "Nodo Pay: no pudimos conectar con Nodo. Inténtalo de nuevo en unos minutos."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay: the API key should start with nodo_live_."
+msgstr "Nodo Pay: la llave debe empezar con nodo_live_."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"Nodo Pay: the key was not accepted. Check that you copied it whole and that "
+"it was not revoked."
+msgstr "Nodo Pay: la llave no fue aceptada. Revisa que la copiaste completa y que no fue revocada."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid ""
+"Nodo Pay: the paid amount does not match this order. Check it before "
+"shipping."
+msgstr "Nodo Pay: el monto pagado no coincide con este pedido. Revísalo antes de enviar."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid ""
+"Nodo Pay: the payment request expired without payment. The customer can pay "
+"again."
+msgstr "Nodo Pay: el enlace de pago venció sin recibir el pago. El cliente puede pagar de nuevo."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "Nodo Pay: the request could not be completed."
+msgstr "Nodo Pay: no se pudo completar la solicitud."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Nodo Pay: the webhook secret starts with whsec_."
+msgstr "Nodo Pay: el secreto del webhook empieza con whsec_."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"Nodo Pay: this is a test key (nodo_test_). Test keys only work on a test "
+"database prepared by Nodo. Use your nodo_live_ key."
+msgstr "Nodo Pay: esta es una llave de prueba (nodo_test_). Las llaves de prueba solo funcionan en una base de datos de prueba preparada por Nodo. Usa tu llave nodo_live_."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"Nodo Pay: this key is not valid here. Use the nodo_live_ key from the app."
+msgstr "Nodo Pay: esta llave no sirve aquí. Usa la llave nodo_live_ de la app."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"Nodo Pay: your business is not enabled to collect yet (verification "
+"pending). Write to us from the app."
+msgstr "Nodo Pay: tu negocio todavía no está habilitado para recibir pagos (verificación pendiente). Escríbenos desde la app."
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,help:payment_nodo_pay.field_payment_provider__nodo_webhook_url
+msgid ""
+"Paste this address in the Nodo app (API integration → Webhook) so paid "
+"orders update by themselves."
+msgstr "Pega esta dirección en la app de Nodo (Integración API → Webhook) para que los pedidos pagados se actualicen solos."
+
+#. module: payment_nodo_pay
+#: model:ir.model,name:payment_nodo_pay.model_payment_provider
+msgid "Payment Provider"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model,name:payment_nodo_pay.model_payment_transaction
+msgid "Payment Transaction"
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,field_description:payment_nodo_pay.field_payment_provider__nodo_webhook_url
+msgid "Payment notice (webhook)"
+msgstr "Aviso de pago (webhook)"
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "Received data with missing charge id."
+msgstr "Llegaron datos sin el id del pago."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Test connection"
+msgstr "Probar conexión"
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "The API did not confirm this charge."
+msgstr "La API no confirmó este pago."
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,help:payment_nodo_pay.field_payment_provider__nodo_webhook_secret
+msgid ""
+"The Nodo app shows it (whsec_…) the first time you save the webhook address."
+msgstr "La app de Nodo te lo muestra (whsec_…) la primera vez que guardas la dirección del webhook."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "The key works (%s)."
+msgstr "La llave funciona (%s)."
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,help:payment_nodo_pay.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid ""
+"This amount is below the minimum for paying with USDT or USDC. Please choose"
+" another payment method."
+msgstr "Este monto está por debajo del mínimo para pagar con USDT o USDC. Elige otra forma de pago."
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid "This charge belongs to another transaction."
+msgstr "Este pago pertenece a otra transacción."
+
+#. module: payment_nodo_pay
+#: model:ir.model.fields,field_description:payment_nodo_pay.field_payment_provider__nodo_webhook_secret
+msgid "Webhook secret"
+msgstr "Secreto del webhook"
+
+#. module: payment_nodo_pay
+#: model_terms:payment.provider,auth_msg:payment_nodo_pay.payment_provider_nodo_pay
+msgid "Your payment has been authorized."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:payment.provider,cancel_msg:payment_nodo_pay.payment_provider_nodo_pay
+msgid "Your payment has been cancelled."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:payment.provider,pending_msg:payment_nodo_pay.payment_provider_nodo_pay
+msgid ""
+"Your payment has been successfully processed but is waiting for approval."
+msgstr ""
+
+#. module: payment_nodo_pay
+#: model_terms:payment.provider,done_msg:payment_nodo_pay.payment_provider_nodo_pay
+msgid "Your payment has been successfully processed."
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "live"
+msgstr "real"
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "nodo_live_…"
+msgstr ""
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "test mode"
+msgstr "modo prueba"
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "whsec_…"
+msgstr ""
+
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Don't have a Nodo Pay account yet?"
+msgstr "¿Aún no tienes cuenta en Nodo Pay?"
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Open your account and verify your business (only once)."
+msgstr "Abre tu cuenta y verifica tu negocio (una sola vez)."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Save the bank account where you want to receive your money."
+msgstr "Guarda la cuenta de banco donde quieres recibir tu dinero."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "In the Nodo app, create your key and paste it below."
+msgstr "En la app de Nodo, crea tu llave y pégala abajo."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Open my Nodo Pay account"
+msgstr "Abrir mi cuenta de Nodo Pay"
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_transaction.py:0
+msgid ""
+"Nodo Pay: the customer sent %(received).2f of %(asked).2f USD. The rest was "
+"too small to send on any network, so the charge counts as paid."
+msgstr ""
+"Nodo Pay: el cliente envió %(received).2f de %(asked).2f USD. Lo que faltaba "
+"era muy poco para enviarlo por cualquier red, así que se da por pagado."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Connect your store in one step"
+msgstr "Conecta tu tienda en un paso"
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Tap \"Connect with Nodo Pay\" and sign in to your Nodo account."
+msgstr "Toca \"Conectar con Nodo Pay\" y entra a tu cuenta de Nodo."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "No account yet? Open it there and verify your business (only once), then save your bank account."
+msgstr "¿Aún no tienes cuenta? Ábrela ahí y verifica tu negocio (una sola vez); luego guarda tu cuenta de banco."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Confirm with Face ID. You come back here connected, with nothing to copy."
+msgstr "Confirma con Face ID. Vuelves aquí ya conectado, sin copiar nada."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Prefer to do it by hand? Create a key in the Nodo app and paste it below."
+msgstr "¿Prefieres hacerlo a mano? Crea una llave en la app de Nodo y pégala abajo."
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Connect with Nodo Pay"
+msgstr "Conectar con Nodo Pay"
+
+#. module: payment_nodo_pay
+#: model_terms:ir.ui.view,arch_db:payment_nodo_pay.payment_provider_form
+msgid "Connect again with Nodo Pay"
+msgstr "Conectar de nuevo con Nodo Pay"
+
+#. module: payment_nodo_pay
+#. odoo-python
+#: code:addons/payment_nodo_pay/models/payment_provider.py:0
+msgid "Only an administrator can connect Nodo Pay."
+msgstr "Solo un administrador puede conectar Nodo Pay."

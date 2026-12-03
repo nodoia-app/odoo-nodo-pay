@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <record id="payment_provider_nodo_pay" model="payment.provider">
+        <field name="name">Nodo Pay</field>
+        <field name="code">nodo_pay</field>
+        <field name="image_128" type="base64" file="payment_nodo_pay/static/src/img/nodo_pay.png"/>
+        <field name="module_id" ref="base.module_payment_nodo_pay"/>
+        <field name="redirect_form_view_id" ref="redirect_form"/>
+        <field name="payment_method_ids"
+               eval="[Command.set([ref('payment_nodo_pay.payment_method_nodo_pay')])]"/>
+    </record>
+
+</odoo>

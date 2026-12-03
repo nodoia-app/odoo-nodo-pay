@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="redirect_form">
+        <!-- Nodo gives a payment page for each charge; its URL carries no query string. -->
+        <form t-att-action="api_url" method="get"/>
+    </template>
+
+</odoo>
