@@ -1,5 +1,5 @@
 {
-    'name': "Nodo Pay: USDT and USDC payments",
+    'name': "Nodo Pay",
     'version': '18.0.1.1.0',
     'category': 'Accounting/Payment Providers',
     'sequence': 350,

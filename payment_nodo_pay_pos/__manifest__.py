@@ -1,8 +1,8 @@
 {
-    'name': "Nodo Pay: Point of Sale QR",
+    'name': "Nodo Pay: POS add-on (installs by itself)",
     'version': '18.0.1.1.0',
     'category': 'Sales/Point of Sale',
-    'summary': "The QR on the POS screen opens the Nodo Pay page straight away.",
+    'summary': "No need to install this one: install Nodo Pay. This add-on is added by itself when you use the Point of Sale.",
     'description': " ",
     'author': "Nodo",
     'website': "https://nodoia.app",
