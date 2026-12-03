@@ -7,7 +7,7 @@
     'author': "Nodo",
     'website': "https://nodoia.app",
     'depends': ['payment_nodo_pay', 'pos_online_payment'],
-    'images': ['static/description/icon.png'],
+    'images': ['static/description/banner.png'],
     'assets': {
         'point_of_sale.assets_prod': [
             'payment_nodo_pay_pos/static/src/**/*',

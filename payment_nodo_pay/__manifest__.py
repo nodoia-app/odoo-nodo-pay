@@ -15,7 +15,7 @@
         'data/payment_provider_data.xml',
         'data/ir_cron_data.xml',
     ],
-    'images': ['static/description/icon.png'],
+    'images': ['static/description/banner.png'],
     'post_init_hook': 'post_init_hook',
     'uninstall_hook': 'uninstall_hook',
     'license': 'LGPL-3',
